@@ -1,0 +1,198 @@
+{
+  "positions": [
+    {
+      "id": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18",
+      "symbol": "BTC",
+      "network": "bsc",
+      "entryPrice": 87545,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T08:57:46.584Z",
+      "txHash": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18"
+    },
+    {
+      "id": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9",
+      "symbol": "ETH",
+      "network": "bsc",
+      "entryPrice": 2929.46,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T08:57:59.813Z",
+      "txHash": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9"
+    },
+    {
+      "id": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087",
+      "symbol": "UNI",
+      "network": "bsc",
+      "entryPrice": 5.806,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T09:52:12.097Z",
+      "txHash": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087"
+    },
+    {
+      "id": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993",
+      "symbol": "LINK",
+      "network": "bsc",
+      "entryPrice": 12.23,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T09:57:15.972Z",
+      "txHash": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993"
+    },
+    {
+      "id": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f",
+      "symbol": "AVAX",
+      "network": "bsc",
+      "entryPrice": 12.27,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:02:22.496Z",
+      "txHash": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f"
+    },
+    {
+      "id": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0",
+      "symbol": "BNB",
+      "network": "bsc",
+      "entryPrice": 837.8,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:16.396Z",
+      "txHash": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0"
+    },
+    {
+      "id": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7",
+      "symbol": "CAKE",
+      "network": "bsc",
+      "entryPrice": 1.819,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:24.420Z",
+      "txHash": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7"
+    },
+    {
+      "id": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9",
+      "symbol": "ADA",
+      "network": "bsc",
+      "entryPrice": 0.3513,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:30.962Z",
+      "txHash": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9"
+    },
+    {
+      "id": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321",
+      "symbol": "DOT",
+      "network": "bsc",
+      "entryPrice": 1.706,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:44.465Z",
+      "txHash": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321"
+    },
+    {
+      "id": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529",
+      "symbol": "ATOM",
+      "network": "bsc",
+      "entryPrice": 1.984,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:53.183Z",
+      "txHash": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529"
+    }
+  ],
+  "trades": [
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 10,
+      "hash": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18",
+      "timestamp": "2025-12-25T08:57:46.349Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ETH",
+      "amountUSD": 10,
+      "hash": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9",
+      "timestamp": "2025-12-25T08:57:56.578Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "UNI",
+      "amountUSD": 10,
+      "hash": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087",
+      "timestamp": "2025-12-25T09:52:11.893Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "LINK",
+      "amountUSD": 10,
+      "hash": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993",
+      "timestamp": "2025-12-25T09:57:15.756Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "AVAX",
+      "amountUSD": 10,
+      "hash": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f",
+      "timestamp": "2025-12-25T10:02:19.263Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BNB",
+      "amountUSD": 5,
+      "hash": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0",
+      "timestamp": "2025-12-25T10:39:15.986Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "CAKE",
+      "amountUSD": 5,
+      "hash": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7",
+      "timestamp": "2025-12-25T10:39:23.187Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ADA",
+      "amountUSD": 5,
+      "hash": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9",
+      "timestamp": "2025-12-25T10:39:30.728Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "DOT",
+      "amountUSD": 5,
+      "hash": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321",
+      "timestamp": "2025-12-25T10:39:37.236Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ATOM",
+      "amountUSD": 5,
+      "hash": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529",
+      "timestamp": "2025-12-25T10:39:52.045Z"
+    }
+  ],
+  "dailyPnL": 0,
+  "lastUpdate": "2025-12-25T10:39:53.183Z"
+}

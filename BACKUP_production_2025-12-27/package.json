@@ -1,0 +1,16 @@
+{
+    "name": "multi-token-trading-bot",
+    "version": "2.0.0",
+    "description": "Production multi-token trading bot for BSC with 12 verified tokens",
+    "main": "bot.js",
+    "scripts": {
+        "start": "node bot.js",
+        "dev": "node bot.js",
+        "test": "node test-prices.js"
+    },
+    "dependencies": {
+        "ethers": "^6.16.0"
+    },
+    "author": "CHEESE Trading",
+    "license": "MIT"
+}

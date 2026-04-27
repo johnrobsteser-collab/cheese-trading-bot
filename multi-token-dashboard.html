@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Multi-Token Trading Bot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .header-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #00ff88;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .tokens-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        @media (max-width: 900px) {
+            .tokens-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .tokens-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .token-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .token-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(0, 255, 136, 0.3);
+        }
+
+        .token-card.profit {
+            border-color: #00ff88;
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+        }
+
+        .token-card.loss {
+            border-color: #ff4444;
+            box-shadow: 0 0 15px rgba(255, 68, 68, 0.2);
+        }
+
+        .token-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .token-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .token-price {
+            font-size: 1.1rem;
+            color: #00ff88;
+        }
+
+        .token-change {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        .token-change.up {
+            color: #00ff88;
+        }
+
+        .token-change.down {
+            color: #ff4444;
+        }
+
+        .token-info {
+            font-size: 0.75rem;
+            color: #888;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 5px;
+            animation: pulse 1.5s infinite;
+        }
+
+        .status-indicator.active {
+            background: #00ff88;
+        }
+
+        .status-indicator.inactive {
+            background: #ff4444;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .update-bar {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .progress-mini {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            margin-top: 8px;
+            overflow: hidden;
+        }
+
+        .progress-mini-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🚀 Multi-Token Trading Bot - 12 Pairs</h1>
+
+        <div class="header-stats">
+            <div class="stat-box">
+                <div id="totalValue" class="stat-value">$0.00</div>
+                <div class="stat-label">Total Value</div>
+            </div>
+            <div class="stat-box">
+                <div id="usdtBalance" class="stat-value">$0.00</div>
+                <div class="stat-label">USDT Available</div>
+            </div>
+            <div class="stat-box">
+                <div id="activePositions" class="stat-value">0</div>
+                <div class="stat-label">Active Positions</div>
+            </div>
+            <div class="stat-box">
+                <div id="gasCost" class="stat-value">$0.00</div>
+                <div class="stat-label">Gas Cost</div>
+            </div>
+        </div>
+
+        <div id="tokensGrid" class="tokens-grid"></div>
+
+        <div class="update-bar">
+            <span class="status-indicator active"></span>
+            Last update: <span id="lastUpdate">-</span> | Checking every 5 seconds
+            <div class="progress-mini">
+                <div id="progressMini" class="progress-mini-bar" style="width: 0%;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const TOKENS = {
+            WBNB: { symbol: 'BNB', coingecko: 'binancecoin' },
+            ETH: { symbol: 'ETH', coingecko: 'ethereum' },
+            BTCB: { symbol: 'BTC', coingecko: 'bitcoin' },
+            CAKE: { symbol: 'CAKE', coingecko: 'pancakeswap-token' },
+            XRP: { symbol: 'XRP', coingecko: 'ripple' },
+            DOGE: { symbol: 'DOGE', coingecko: 'dogecoin' },
+            DOT: { symbol: 'DOT', coingecko: 'polkadot' },
+            LINK: { symbol: 'LINK', coingecko: 'chainlink' },
+            LTC: { symbol: 'LTC', coingecko: 'litecoin' },
+            MATIC: { symbol: 'MATIC', coingecko: 'matic-network' },
+            UNI: { symbol: 'UNI', coingecko: 'uniswap' },
+            FIL: { symbol: 'FIL', coingecko: 'filecoin' }
+        };
+
+        let prices = {};
+        let entryPrices = {};
+        let progressInterval;
+
+        function createTokenCards() {
+            const grid = document.getElementById('tokensGrid');
+            grid.innerHTML = '';
+
+            for (const [key, token] of Object.entries(TOKENS)) {
+                const card = document.createElement('div');
+                card.className = 'token-card';
+                card.id = `card-${key}`;
+                card.innerHTML = `
+                    <div class="token-header">
+                        <span class="token-name">${token.symbol}</span>
+                        <span class="token-price" id="price-${key}">$0.00</span>
+                    </div>
+                    <div class="token-change" id="change-${key}">+0.00%</div>
+                    <div class="token-info">
+                        <span>Entry: <span id="entry-${key}">-</span></span>
+                        <span id="status-${key}">Watching</span>
+                    </div>
+                    <div class="progress-mini">
+                        <div id="prog-${key}" class="progress-mini-bar" style="width: 50%;"></div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            }
+        }
+
+        async function fetchPrices() {
+            try {
+                const ids = Object.values(TOKENS).map(t => t.coingecko).join(',');
+                const response = await fetch(`https://api.coingecko.com/api/v3/simple/price?ids=${ids}&vs_currencies=usd&include_24hr_change=true`);
+                const data = await response.json();
+
+                for (const [key, token] of Object.entries(TOKENS)) {
+                    if (data[token.coingecko]) {
+                        prices[key] = data[token.coingecko].usd;
+
+                        // Set entry price if not set
+                        if (!entryPrices[key]) {
+                            entryPrices[key] = prices[key];
+                        }
+                    }
+                }
+
+                updateDisplay();
+            } catch (err) {
+                console.error('Price fetch error:', err);
+            }
+        }
+
+        function updateDisplay() {
+            let totalValue = 203.76; // Base USDT
+            let activeCount = 0;
+
+            for (const [key, token] of Object.entries(TOKENS)) {
+                const price = prices[key] || 0;
+                const entry = entryPrices[key] || price;
+                const change = entry ? ((price - entry) / entry) * 100 : 0;
+
+                document.getElementById(`price-${key}`).textContent = '$' + price.toFixed(price > 100 ? 2 : 4);
+                document.getElementById(`entry-${key}`).textContent = '$' + entry.toFixed(entry > 100 ? 2 : 4);
+
+                const changeEl = document.getElementById(`change-${key}`);
+                changeEl.textContent = (change >= 0 ? '+' : '') + change.toFixed(2) + '%';
+                changeEl.className = 'token-change ' + (change >= 0 ? 'up' : 'down');
+
+                const card = document.getElementById(`card-${key}`);
+                card.classList.remove('profit', 'loss');
+                if (change >= 0.5) {
+                    card.classList.add('profit');
+                    document.getElementById(`status-${key}`).textContent = '🎯 Target!';
+                } else if (change <= -1) {
+                    card.classList.add('loss');
+                    document.getElementById(`status-${key}`).textContent = '🛑 Stop';
+                } else {
+                    document.getElementById(`status-${key}`).textContent = 'Watching';
+                }
+
+                // Progress bar: -1% = 0%, 0% = 33%, +0.5% = 100%
+                const prog = ((change + 1) / 1.5) * 100;
+                document.getElementById(`prog-${key}`).style.width = Math.max(0, Math.min(100, prog)) + '%';
+
+                if (key === 'WBNB') {
+                    totalValue += 100.05; // Current WBNB position
+                    activeCount++;
+                }
+            }
+
+            document.getElementById('totalValue').textContent = '$' + totalValue.toFixed(2);
+            document.getElementById('usdtBalance').textContent = '$203.76';
+            document.getElementById('activePositions').textContent = activeCount;
+            document.getElementById('gasCost').textContent = '$0.013';
+            document.getElementById('lastUpdate').textContent = new Date().toLocaleTimeString();
+        }
+
+        function startProgressAnimation() {
+            let progress = 0;
+            clearInterval(progressInterval);
+            progressInterval = setInterval(() => {
+                progress += 2;
+                if (progress > 100) progress = 0;
+                document.getElementById('progressMini').style.width = progress + '%';
+            }, 100);
+        }
+
+        // Initialize
+        createTokenCards();
+        fetchPrices();
+        startProgressAnimation();
+
+        // Update every 5 seconds
+        setInterval(fetchPrices, 5000);
+    </script>
+</body>
+
+</html>

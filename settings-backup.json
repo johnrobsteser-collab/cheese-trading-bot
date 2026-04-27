@@ -1,0 +1,90 @@
+{
+    "version": "2.0",
+    "createdAt": "2025-12-27T13:50:00+08:00",
+    "wallet": "0x9a4E604Ccef19f1ab9A4509dccB2F00D244d394E",
+    "config": {
+        "tradeSize": 50,
+        "takeProfitPercent": 0.5,
+        "stopLossPercent": -1.0,
+        "checkIntervalMs": 20000,
+        "maxGasUsd": 0.05,
+        "minProfitUsd": 0.10,
+        "slippagePercent": 2
+    },
+    "contracts": {
+        "pancakeRouter": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
+        "usdt": "0x55d398326f99059fF775485246999027B3197955"
+    },
+    "tokens": {
+        "WBNB": {
+            "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "ETH": {
+            "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "BTCB": {
+            "address": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "CAKE": {
+            "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "XRP": {
+            "address": "0x1D2F0da169ceB9fC7B3144628dB156f3F6c60dBE",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "DOGE": {
+            "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+            "decimals": 8,
+            "hasLiquidity": true
+        },
+        "DOT": {
+            "address": "0x7083609fCE4d1d8Dc0C979AAb8c869Ea2C873402",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "LINK": {
+            "address": "0xF8A0BF9cF54Bb92F17374d9e9A321E6a111a51bD",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "LTC": {
+            "address": "0x4338665CBB7B2485A8855A139b75D5e34AB0DB94",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "MATIC": {
+            "address": "0xCC42724C6683B7E57334c4E856f4c9965ED682bD",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "UNI": {
+            "address": "0xBf5140A22578168FD562DCcF235E5D43A02ce9B1",
+            "decimals": 18,
+            "hasLiquidity": true
+        },
+        "FIL": {
+            "address": "0x0D8Ce2A99Bb6e3B7Db580eD848240e4a0F9aE153",
+            "decimals": 18,
+            "hasLiquidity": true
+        }
+    },
+    "gasSettings": {
+        "approveGasLimit": 100000,
+        "swapGasLimit": 300000,
+        "currentGasCostUsd": 0.0126
+    },
+    "bugsFixed": [
+        "#49: Router needs 18 decimals for all tokens",
+        "#50: BSC USDT uses 18 decimals not 6"
+    ],
+    "notes": "Multi-token trading bot with 12 verified tokens. All have liquidity on PancakeSwap."
+}

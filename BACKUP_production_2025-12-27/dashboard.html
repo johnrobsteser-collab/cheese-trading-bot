@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>CHEESE Trading Bot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a14;
+            --bg-card: rgba(18, 18, 31, 0.95);
+            --accent-green: #00ff88;
+            --accent-red: #ff3366;
+            --accent-blue: #667eea;
+            --accent-purple: #764ba2;
+            --accent-orange: #f5a623;
+            --text-primary: #ffffff;
+            --text-secondary: #8892b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(ellipse at 20% 30%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(118, 75, 162, 0.1) 0%, transparent 50%);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 12px;
+        }
+
+        /* Mobile-first Header */
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+            margin-bottom: 15px;
+            gap: 12px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .logo-text h1 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .logo-text span {
+            font-size: 0.65rem;
+            color: var(--text-secondary);
+            display: none;
+        }
+
+        .connect-btn {
+            padding: 10px 18px;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            border: none;
+            border-radius: 25px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .connect-btn.connected {
+            background: linear-gradient(135deg, var(--accent-green), #00cc6a);
+        }
+
+        .wallet-address {
+            padding: 6px 12px;
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid rgba(0, 255, 136, 0.3);
+            border-radius: 20px;
+            font-family: monospace;
+            font-size: 0.75rem;
+            color: var(--accent-green);
+            display: none;
+        }
+
+        /* Tabs for Mobile Navigation */
+        .mobile-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+            overflow-x: auto;
+            padding-bottom: 5px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .mobile-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .tab-btn {
+            padding: 10px 16px;
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            color: #fff;
+            border-color: transparent;
+        }
+
+        /* Stats Row - Horizontal Scroll on Mobile */
+        .stats-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            overflow-x: auto;
+            padding-bottom: 5px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .stats-row::-webkit-scrollbar {
+            display: none;
+        }
+
+        .stat-mini {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 12px 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            min-width: 100px;
+            flex-shrink: 0;
+        }
+
+        .stat-mini-label {
+            font-size: 0.65rem;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+
+        .stat-mini-value {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .stat-mini-value.green {
+            color: var(--accent-green);
+        }
+
+        /* Tab Content Areas */
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Token Grid - Responsive */
+        .tokens-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .token-mini {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            touch-action: manipulation;
+        }
+
+        .token-mini:active {
+            transform: scale(0.98);
+        }
+
+        .token-mini.selected {
+            border-color: var(--accent-orange);
+            box-shadow: 0 0 12px rgba(245, 166, 35, 0.2);
+        }
+
+        .token-mini-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .token-mini-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .token-mini-logo {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.65rem;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .token-mini-name {
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        .token-mini-check {
+            width: 18px;
+            height: 18px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .token-mini-check.checked {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+        }
+
+        .token-mini-check.checked::after {
+            content: '✓';
+            font-size: 10px;
+            color: #000;
+        }
+
+        .token-mini-price {
+            font-size: 1rem;
+            font-weight: 700;
+            margin: 4px 0;
+        }
+
+        .token-mini-change {
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .token-mini-change.up {
+            background: rgba(0, 255, 136, 0.15);
+            color: var(--accent-green);
+        }
+
+        .token-mini-change.down {
+            background: rgba(255, 51, 102, 0.15);
+            color: var(--accent-red);
+        }
+
+        /* Trading Panel */
+        .panel-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            margin-bottom: 15px;
+        }
+
+        .panel-card h3 {
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trade-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group label {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .form-group input,
+        .form-group select {
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: #fff;
+            font-size: 1rem;
+            -webkit-appearance: none;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .trade-btns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .trade-btn {
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .trade-btn.buy {
+            background: linear-gradient(135deg, var(--accent-green), #00cc6a);
+            color: #000;
+        }
+
+        .trade-btn.sell {
+            background: linear-gradient(135deg, var(--accent-red), #cc2255);
+            color: #fff;
+        }
+
+        .trade-btn:active {
+            transform: scale(0.98);
+        }
+
+        .auto-btn {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 1rem;
+        }
+
+        .auto-btn.start {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            color: #fff;
+        }
+
+        .auto-btn.stop {
+            background: rgba(255, 51, 102, 0.2);
+            color: var(--accent-red);
+            border: 1px solid var(--accent-red);
+        }
+
+        /* Activity Log */
+        .activity-log {
+            max-height: 120px;
+            overflow-y: auto;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 0.7rem;
+            font-family: monospace;
+        }
+
+        .log-entry {
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .log-time {
+            color: var(--text-secondary);
+        }
+
+        .log-buy {
+            color: var(--accent-green);
+        }
+
+        .log-sell {
+            color: var(--accent-red);
+        }
+
+        /* Footer */
+        .footer {
+            padding: 12px 16px;
+            background: var(--bg-card);
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.7rem;
+            color: var(--text-secondary);
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .footer-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--accent-green);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        /* Desktop Enhancements */
+        @media (min-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header {
+                padding: 15px 25px;
+            }
+
+            .logo-text h1 {
+                font-size: 1.4rem;
+            }
+
+            .logo-text span {
+                display: block;
+            }
+
+            .mobile-tabs {
+                display: none;
+            }
+
+            .tab-content {
+                display: block !important;
+            }
+
+            .main-grid {
+                display: grid;
+                grid-template-columns: 1fr 350px;
+                gap: 20px;
+            }
+
+            .tokens-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .stats-row {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                overflow: visible;
+            }
+
+            .stat-mini {
+                min-width: unset;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .tokens-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-animation"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">🧀</div>
+                <div class="logo-text">
+                    <h1>CHEESE Bot</h1>
+                    <span>AI-Powered Trader</span>
+                </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div id="walletAddress" class="wallet-address"></div>
+                <button id="connectBtn" class="connect-btn" onclick="connectWallet()">🦊 Connect</button>
+            </div>
+        </header>
+
+        <div class="stats-row">
+            <div class="stat-mini">
+                <div class="stat-mini-label">💰 Portfolio</div>
+                <div id="totalValue" class="stat-mini-value">$303.81</div>
+            </div>
+            <div class="stat-mini">
+                <div class="stat-mini-label">💵 USDT</div>
+                <div id="usdtBalance" class="stat-mini-value">$203.76</div>
+            </div>
+            <div class="stat-mini">
+                <div class="stat-mini-label">📊 Positions</div>
+                <div id="activePositions" class="stat-mini-value">0</div>
+            </div>
+            <div class="stat-mini">
+                <div class="stat-mini-label">📈 Profit</div>
+                <div id="totalProfit" class="stat-mini-value green">$0.00</div>
+            </div>
+            <div class="stat-mini">
+                <div class="stat-mini-label">⛽ Gas</div>
+                <div class="stat-mini-value">$0.01</div>
+            </div>
+        </div>
+
+        <!-- Mobile Tabs -->
+        <div class="mobile-tabs">
+            <button class="tab-btn active" onclick="showTab('tokens')">📊 Tokens</button>
+            <button class="tab-btn" onclick="showTab('trade')">📝 Trade</button>
+            <button class="tab-btn" onclick="showTab('auto')">🤖 Auto</button>
+            <button class="tab-btn" onclick="showTab('log')">📋 Log</button>
+        </div>
+
+        <div class="main-grid">
+            <!-- Tokens Tab -->
+            <div id="tab-tokens" class="tab-content active">
+                <div id="tokensGrid" class="tokens-grid"></div>
+            </div>
+
+            <!-- Right Panel (always visible on desktop) -->
+            <div class="right-panel">
+                <!-- Manual Trading Tab -->
+                <div id="tab-trade" class="tab-content">
+                    <div class="panel-card">
+                        <h3>📝 Manual Trade</h3>
+                        <div class="trade-form">
+                            <div class="form-group">
+                                <label>Token</label>
+                                <select id="tradeToken">
+                                    <option value="BNB">BNB</option>
+                                    <option value="ETH">ETH</option>
+                                    <option value="BTC">BTC</option>
+                                    <option value="CAKE">CAKE</option>
+                                    <option value="XRP">XRP</option>
+                                    <option value="DOGE">DOGE</option>
+                                    <option value="DOT">DOT</option>
+                                    <option value="LINK">LINK</option>
+                                    <option value="LTC">LTC</option>
+                                    <option value="UNI">UNI</option>
+                                    <option value="FIL">FIL</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Amount (USDT)</label>
+                                <input type="number" id="tradeAmount" value="50" min="10">
+                            </div>
+                            <div class="trade-btns">
+                                <button class="trade-btn buy" onclick="manualBuy()">🟢 BUY</button>
+                                <button class="trade-btn sell" onclick="manualSell()">🔴 SELL</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Auto Trading Tab -->
+                <div id="tab-auto" class="tab-content">
+                    <div class="panel-card">
+                        <h3>🤖 Auto Trading</h3>
+                        <div class="trade-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Take Profit %</label>
+                                    <input type="number" id="takeProfit" value="0.5" step="0.1">
+                                </div>
+                                <div class="form-group">
+                                    <label>Stop Loss %</label>
+                                    <input type="number" id="stopLoss" value="1.0" step="0.1">
+                                </div>
+                            </div>
+                            <button id="autoBtn" class="auto-btn start" onclick="toggleAuto()">▶️ Start
+                                Auto-Trading</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity Log Tab -->
+                <div id="tab-log" class="tab-content">
+                    <div class="panel-card">
+                        <h3>📋 Activity</h3>
+                        <div id="activityLog" class="activity-log">
+                            <div class="log-entry"><span class="log-time">--:--</span> Ready to connect...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-status">
+                <div class="status-dot"></div><span>Updated: <span id="lastUpdate">-</span></span>
+            </div>
+            <span><strong>PancakeSwap</strong> • <strong>BSC</strong></span>
+        </footer>
+    </div>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.2.umd.min.js"></script>
+    <script>
+        const TOKENS = {
+            BNB: { symbol: 'BNB', coingecko: 'binancecoin', color: '#F0B90B', selected: true },
+            ETH: { symbol: 'ETH', coingecko: 'ethereum', color: '#627EEA', selected: true },
+            BTC: { symbol: 'BTC', coingecko: 'bitcoin', color: '#F7931A', selected: true },
+            CAKE: { symbol: 'CAKE', coingecko: 'pancakeswap-token', color: '#D1884F', selected: false },
+            XRP: { symbol: 'XRP', coingecko: 'ripple', color: '#23292F', selected: false },
+            DOGE: { symbol: 'DOGE', coingecko: 'dogecoin', color: '#C2A633', selected: false },
+            DOT: { symbol: 'DOT', coingecko: 'polkadot', color: '#E6007A', selected: false },
+            LINK: { symbol: 'LINK', coingecko: 'chainlink', color: '#375BD2', selected: false },
+            LTC: { symbol: 'LTC', coingecko: 'litecoin', color: '#BFBBBB', selected: false },
+            MATIC: { symbol: 'MATIC', coingecko: 'matic-network', color: '#8247E5', selected: false },
+            UNI: { symbol: 'UNI', coingecko: 'uniswap', color: '#FF007A', selected: false },
+            FIL: { symbol: 'FIL', coingecko: 'filecoin', color: '#0090FF', selected: false }
+        };
+
+        // Default prices (updated when API works)
+        let prices = {
+            BNB: 840, ETH: 2940, BTC: 87500, CAKE: 1.82,
+            XRP: 2.35, DOGE: 0.123, DOT: 7.1, LINK: 13.5,
+            LTC: 97, MATIC: 0.97, UNI: 5.97, FIL: 1.24
+        };
+        let entryPrices = { ...prices };
+        let isConnected = false, isAutoTrading = false;
+
+        function showTab(tab) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            event.target.classList.add('active');
+            document.getElementById('tab-' + tab).classList.add('active');
+        }
+
+        function addLog(msg, type = '') {
+            const log = document.getElementById('activityLog');
+            const time = new Date().toLocaleTimeString().slice(0, 5);
+            log.innerHTML = `<div class="log-entry"><span class="log-time">${time}</span> <span class="log-${type}">${msg}</span></div>` + log.innerHTML;
+        }
+
+        async function connectWallet() {
+            if (typeof window.ethereum === 'undefined') { alert('Install MetaMask'); return; }
+            try {
+                const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+                isConnected = true;
+                document.getElementById('connectBtn').textContent = '✅';
+                document.getElementById('connectBtn').classList.add('connected');
+                document.getElementById('walletAddress').textContent = accounts[0].slice(0, 4) + '..' + accounts[0].slice(-3);
+                document.getElementById('walletAddress').style.display = 'block';
+                addLog('Connected!', 'buy');
+            } catch (e) { alert('Failed: ' + e.message); }
+        }
+
+        function manualBuy() {
+            if (!isConnected) { alert('Connect wallet first'); return; }
+            const token = document.getElementById('tradeToken').value;
+            const amount = document.getElementById('tradeAmount').value;
+            addLog(`BUY $${amount} ${token}`, 'buy');
+            alert(`Buying $${amount} ${token}...`);
+        }
+
+        function manualSell() {
+            if (!isConnected) { alert('Connect wallet first'); return; }
+            const token = document.getElementById('tradeToken').value;
+            addLog(`SELL ${token}`, 'sell');
+            alert(`Selling ${token}...`);
+        }
+
+        function toggleAuto() {
+            if (!isConnected) { alert('Connect wallet first'); return; }
+            isAutoTrading = !isAutoTrading;
+            const btn = document.getElementById('autoBtn');
+            btn.textContent = isAutoTrading ? '⏹️ Stop' : '▶️ Start Auto-Trading';
+            btn.classList.toggle('start', !isAutoTrading);
+            btn.classList.toggle('stop', isAutoTrading);
+            addLog(isAutoTrading ? 'Auto STARTED' : 'Auto STOPPED', isAutoTrading ? 'buy' : 'sell');
+        }
+
+        function toggleToken(key) { TOKENS[key].selected = !TOKENS[key].selected; createTokenCards(); }
+
+        function createTokenCards() {
+            const grid = document.getElementById('tokensGrid');
+            grid.innerHTML = '';
+            for (const [key, token] of Object.entries(TOKENS)) {
+                const price = prices[key] || 0;
+                const entry = entryPrices[key] || price;
+                const change = entry ? ((price - entry) / entry) * 100 : 0;
+                const card = document.createElement('div');
+                card.className = 'token-mini' + (token.selected ? ' selected' : '');
+                card.onclick = () => toggleToken(key);
+                card.innerHTML = `
+                    <div class="token-mini-header">
+                        <div class="token-mini-info">
+                            <div class="token-mini-logo" style="background: ${token.color}30; border-color: ${token.color};">${token.symbol[0]}</div>
+                            <span class="token-mini-name">${token.symbol}</span>
+                        </div>
+                        <div class="token-mini-check ${token.selected ? 'checked' : ''}"></div>
+                    </div>
+                    <div class="token-mini-price">$${price.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: price > 100 ? 2 : 4 })}</div>
+                    <span class="token-mini-change ${change >= 0 ? 'up' : 'down'}">${change >= 0 ? '+' : ''}${change.toFixed(2)}%</span>
+                `;
+                grid.appendChild(card);
+            }
+            document.getElementById('activePositions').textContent = Object.values(TOKENS).filter(t => t.selected).length;
+        }
+
+        async function fetchPrices() {
+            try {
+                const ids = Object.values(TOKENS).map(t => t.coingecko).join(',');
+                // Try direct API first, then CORS proxy if blocked
+                let data;
+                try {
+                    const res = await fetch(`https://api.coingecko.com/api/v3/simple/price?ids=${ids}&vs_currencies=usd`);
+                    data = await res.json();
+                } catch (corsErr) {
+                    // Use CORS proxy as fallback
+                    const proxyRes = await fetch(`https://corsproxy.io/?https://api.coingecko.com/api/v3/simple/price?ids=${ids}&vs_currencies=usd`);
+                    data = await proxyRes.json();
+                }
+                for (const [key, token] of Object.entries(TOKENS)) {
+                    if (data[token.coingecko]) {
+                        prices[key] = data[token.coingecko].usd;
+                        if (!entryPrices[key]) entryPrices[key] = prices[key];
+                    }
+                }
+                createTokenCards();
+                document.getElementById('lastUpdate').textContent = new Date().toLocaleTimeString();
+            } catch (e) {
+                console.error('Price fetch error:', e);
+                // Still show cards with default/cached prices
+                createTokenCards();
+                document.getElementById('lastUpdate').textContent = 'Offline - ' + new Date().toLocaleTimeString();
+            }
+        }
+
+        // Initialize with default prices immediately
+        createTokenCards();
+        fetchPrices();
+        setInterval(fetchPrices, 10000); // Check every 10 seconds
+    </script>
+</body>
+
+</html>

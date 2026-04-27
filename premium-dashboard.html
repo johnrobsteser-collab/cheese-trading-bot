@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cheese AI | Institutional Trading Terminal</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+    <style>
+        :root {
+            --bg-dark: #020617;
+            --bg-card: #0f172a;
+            --border: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-gold: #fbbf24;
+            --accent-green: #10b981;
+            --accent-red: #ef4444;
+            --accent-blue: #3b82f6;
+            --glow: 0 0 20px rgba(251, 191, 36, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+        header {
+            background: rgba(15, 23, 42, 0.9);
+            border-bottom: 1px solid var(--border);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-box {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #f59e0b, #fbbf24);
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            box-shadow: var(--glow);
+        }
+
+        .brand-text h1 {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .brand-text span {
+            font-size: 0.75rem;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .system-status {
+            display: flex;
+            gap: 15px;
+        }
+
+        .status-pill {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--text-secondary);
+        }
+
+        .dot.active {
+            background: var(--accent-green);
+            box-shadow: 0 0 10px var(--accent-green);
+            animation: pulse 2s infinite;
+        }
+
+        .btn-connect {
+            background: linear-gradient(135deg, var(--accent-gold), #f59e0b);
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-connect:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+        }
+
+        /* MAIN GRID */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr 350px;
+            grid-template-rows: 1fr 300px;
+            gap: 20px;
+            padding: 20px;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--border), transparent);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* METRICS */
+        .metric-big {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 10px 0;
+        }
+
+        .metric-sub {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .trend-up {
+            color: var(--accent-green);
+        }
+
+        .trend-down {
+            color: var(--accent-red);
+        }
+
+        /* AI VISUALIZER */
+        .brain-visual {
+            flex: 1;
+            background: radial-gradient(circle at center, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .brain-node {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pulse-ring {
+            position: absolute;
+            border: 1px solid var(--accent-blue);
+            border-radius: 50%;
+            opacity: 0;
+            animation: ripple 3s infinite linear;
+        }
+
+        /* LOGS */
+        .log-container {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .log-entry {
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            gap: 10px;
+        }
+
+        .log-time {
+            color: var(--accent-blue);
+        }
+
+        .log-msg {
+            color: var(--text-primary);
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            text-align: left;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            padding: 10px 5px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        td {
+            padding: 12px 5px;
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(2, 6, 23, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+        }
+
+        .overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .overlay-content {
+            background: var(--bg-card);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        /* ANIMATIONS */
+        @keyframes pulse {
+            0% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.5;
+            }
+        }
+
+        @keyframes ripple {
+            from {
+                width: 0px;
+                height: 0px;
+                opacity: 0.8;
+            }
+
+            to {
+                width: 200px;
+                height: 200px;
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- OVERLAY for NON-CONNECTED USERS -->
+    <div id="welcome-overlay" class="overlay">
+        <div class="overlay-content">
+            <div class="logo-box" style="margin: 0 auto 20px auto; width: 60px; height: 60px; font-size: 2rem;">🧀</div>
+            <h2 style="font-size: 1.8rem; margin-bottom: 10px;">Welcome to Cheese AI</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 30px;">Connect your wallet to access the
+                Institutional Trading Suite.</p>
+            <button class="btn-connect" style="margin: 0 auto; padding: 15px 40px; font-size: 1.1rem;"
+                onclick="connectWallet()">
+                <i class="fas fa-wallet"></i> Connect Wallet
+            </button>
+        </div>
+    </div>
+
+    <header>
+        <div class="brand">
+            <div class="logo-box">🧀</div>
+            <div class="brand-text">
+                <h1>CHEESE AI</h1>
+                <span>Institutional Suite</span>
+            </div>
+        </div>
+
+        <div class="header-controls">
+            <div class="system-status">
+                <div class="status-pill">
+                    <div class="dot active"></div>
+                    NEURAL ENGINE: ONLINE
+                </div>
+                <div class="status-pill">
+                    <div class="dot active"></div>
+                    WATCHDOG: SCANNING
+                </div>
+            </div>
+
+            <button id="btn-wallet" class="btn-connect" onclick="connectWallet()">
+                <i class="fas fa-wallet"></i> Connect Wallet
+            </button>
+        </div>
+    </header>
+
+    <div class="dashboard-grid">
+        <!-- LEFT COLUMN: STATS -->
+        <div style="display: grid; grid-template-rows: 1fr 1fr 1fr; gap: 20px;">
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-wallet"></i> Managed Assets</span>
+                </div>
+                <div class="metric-big" id="total-equity">$0.00</div>
+                <div class="metric-sub">USDT Balance: <span id="usdt-bal"
+                        style="color: var(--text-primary)">$0.00</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-chart-line"></i> Net Profit</span>
+                </div>
+                <div class="metric-big trend-up" id="net-profit">+$0.00</div>
+                <div class="metric-sub">Session Yield: <span class="trend-up" id="yield-percent">0.00%</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-brain"></i> AI Knowledge</span></div>
+                <div class="metric-big" style="color: var(--accent-blue)" id="ai-states">0</div>
+                <div class="metric-sub">Market Scenarios Learned</div>
+            </div>
+        </div>
+
+        <!-- MIDDLE COLUMN: MAIN VISUALS -->
+        <div style="display: grid; grid-template-rows: 2fr 1fr; gap: 20px;">
+            <!-- CHART -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-title"><i class="fas fa-analytics"></i> Live Market Analysis</span>
+                    <div
+                        style="font-size: 0.8rem; color: var(--accent-green); display: flex; align-items: center; gap: 5px;">
+                        <span class="dot active" style="width: 6px; height: 6px;"></span> REAL-TIME
+                    </div>
+                </div>
+                <!-- CHART JS CANVAS -->
+                <div style="flex: 1; position: relative;">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </div>
+
+            <!-- ACTIVE TRADES -->
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-bolt"></i> Active Positions</span>
+                </div>
+                <div id="active-position-container"
+                    style="flex: 1; display: flex; align-items: center; justify-content: center; color: var(--text-secondary);">
+
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: AI & LOGS -->
+        <div style="display: grid; grid-template-rows: 1fr 2fr; gap: 20px;">
+            <!-- AI BRAIN VISUAL -->
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-microchip"></i> Neural
+                        Confidence</span></div>
+                <div class="brain-visual">
+                    <div class="pulse-ring" style="width: 50px; height: 50px; animation-delay: 0s;"></div>
+                    <div class="pulse-ring" style="width: 50px; height: 50px; animation-delay: 1s;"></div>
+                    <div class="pulse-ring" style="width: 50px; height: 50px; animation-delay: 2s;"></div>
+                    <div style="z-index: 2; font-size: 1.5rem; font-weight: bold; color: var(--accent-blue);"
+                        id="ai-confidence">
+                        98%
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 10px; font-size: 0.8rem; color: var(--accent-blue);">
+                    Q-LEARNING MODEL ACTIVE</div>
+            </div>
+
+            <!-- LOGS -->
+            <div class="card">
+                <div class="card-header"><span class="card-title"><i class="fas fa-terminal"></i> System Log</span>
+                </div>
+                <div class="log-container" id="sys-log">
+                    <!-- Logs go here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM ROW: ASSETS -->
+        <div class="card" style="grid-column: span 3;">
+            <div class="card-header"><span class="card-title"><i class="fas fa-coins"></i> Watchlist Assets (EMA
+                    Monitor)</span></div>
+            <table id="asset-table">
+                <thead>
+                    <tr>
+                        <th>ASSET</th>
+                        <th>PRICE</th>
+                        <th>POSSIBLE ENTRY</th>
+                        <th>AI SIGNAL</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        // --- WEB3 LOGIC ---
+        let provider, signer, userAddress;
+
+        async function connectWallet() {
+            if (window.ethereum) {
+                try {
+                    // Request Access
+                    await window.ethereum.request({ method: 'eth_requestAccounts' });
+                    provider = new ethers.providers.Web3Provider(window.ethereum);
+                    signer = provider.getSigner();
+                    userAddress = await signer.getAddress();
+
+                    // Update UI
+                    document.getElementById('welcome-overlay').classList.remove('active');
+                    const btn = document.getElementById('btn-wallet');
+                    btn.innerHTML = `<span style="font-family: monospace">${userAddress.slice(0, 6)}...${userAddress.slice(-4)}</span> <i class="fas fa-user-check"></i>`;
+                    btn.style.background = 'rgba(16, 185, 129, 0.2)';
+                    btn.style.color = '#10b981';
+                    btn.style.border = '1px solid #10b981';
+
+                    // Add Log
+                    addToLog(`Identity Verified: ${userAddress} connected via MetaMask.`);
+
+                } catch (err) {
+                    alert("Connection Failed: " + err.message);
+                }
+            } else {
+                alert("Please install MetaMask to use the Trading Suite.");
+            }
+        }
+
+        // --- LOG LOGIC ---
+        function addToLog(msg) {
+            const log = document.getElementById('sys-log');
+            const time = new Date().toLocaleTimeString();
+            log.innerHTML = `<div class="log-entry"><span class="log-time">[${time}]</span> <span class="log-msg">${msg}</span></div>` + log.innerHTML;
+            if (log.children.length > 50) log.lastChild.remove();
+        }
+
+        // --- DASHBOARD LOGIC ---
+        const ctx = document.getElementById('performanceChart').getContext('2d');
+        const chart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: [],
+                datasets: [{
+                    label: 'Portfolio Value (USDT)',
+                    data: [],
+                    borderColor: '#fbbf24',
+                    backgroundColor: 'rgba(251, 191, 36, 0.1)',
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { display: false },
+                    y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8' } }
+                }
+            }
+        });
+
+        async function updateDashboard() {
+            try {
+                const res = await fetch('dashboard-data.json?t=' + Date.now());
+                const data = await res.json();
+
+                // 1. STATS
+                document.getElementById('total-equity').innerText = '$' + data.portfolio.total.toFixed(2);
+                document.getElementById('usdt-bal').innerText = '$' + data.portfolio.usdt.toFixed(2);
+                document.getElementById('net-profit').innerText = (data.portfolio.profit >= 0 ? '+' : '') + '$' + data.portfolio.profit.toFixed(2);
+                document.getElementById('ai-states').innerText = data.ai.states;
+
+                // 2. POSITION
+                const posContainer = document.getElementById('active-position-container');
+                if (data.position) {
+                    const entry = data.position.entryPrice;
+                    const price = data.prices[data.position.symbol] || entry;
+                    const pnl = ((price - entry) / entry) * 100;
+
+                    posContainer.innerHTML = `
+                        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 20px;">
+                            <div>
+                                <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-primary);">${data.position.symbol}</div>
+                                <div style="font-size: 0.9rem; color: var(--text-secondary);">Entry: $${entry.toFixed(4)}</div>
+                            </div>
+                            <div style="text-align: right;">
+                                <div style="font-size: 1.8rem; font-weight: bold; color: ${pnl >= 0 ? '#10b981' : '#ef4444'};">
+                                    ${pnl >= 0 ? '+' : ''}${pnl.toFixed(2)}%
+                                </div>
+                                <div style="font-size: 0.8rem; color: var(--text-secondary);">PNL</div>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    posContainer.innerHTML = `
+                        <div style="text-align: center;">
+                            <i class="fas fa-radar" style="font-size: 2rem; margin-bottom: 10px; opacity: 0.5; color: var(--accent-gold);"></i>
+                            <div style="color: var(--text-secondary);">Scanning for High-Probability Entries...</div>
+                        </div>
+                    `;
+                }
+
+                // 3. TABLE
+                const tbody = document.querySelector('#asset-table tbody');
+                tbody.innerHTML = '';
+                for (const [symbol, price] of Object.entries(data.prices)) {
+                    tbody.innerHTML += `
+                        <tr>
+                            <td style="font-weight: 700; color: var(--text-primary);"><i class="fab fa-${symbol.toLowerCase() === 'eth' ? 'ethereum' : 'bitcoin'}"></i> ${symbol}</td>
+                            <td>$${price.toFixed(4)}</td>
+                            <td style="color: var(--text-secondary);">Analyzing...</td>
+                            <td><span style="color: var(--accent-blue); font-weight: bold;">NEURAL SCAN</span></td>
+                            <td><span class="status-pill" style="padding: 2px 10px; font-size: 0.7rem; border-color: transparent; background: rgba(59, 130, 246, 0.1); color: var(--accent-blue);">WATCHING</span></td>
+                        </tr>
+                    `;
+                }
+
+                // 4. CHART
+                if (data.portfolio.total) {
+                    const now = new Date().toLocaleTimeString();
+                    chart.data.labels.push(now);
+                    chart.data.datasets[0].data.push(data.portfolio.total);
+                    if (chart.data.labels.length > 20) {
+                        chart.data.labels.shift();
+                        chart.data.datasets[0].data.shift();
+                    }
+                    chart.update();
+                }
+
+                // Heartbeat log
+                addToLog('Received telemetry from Neural Engine... OK');
+
+            } catch (e) {
+                // Ignore
+            }
+        }
+
+        setInterval(updateDashboard, 2000);
+        updateDashboard();
+
+        // Auto connect if already permitted
+        if (window.ethereum && window.ethereum.selectedAddress) connectWallet();
+    </script>
+</body>
+
+</html>

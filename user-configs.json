@@ -1,0 +1,18 @@
+{
+  "0x9a4e604ccef19f1ab9a4509dccb2f00d244d394e": {
+    "encryptedKey": "9c7adfcd43e74b5299fdb4a20c86326e:2aad8eb4922938542ea9243d19f13b699851e9c742b71edda6b52dc2a7501fc39c630641932c217856419b64fa22573b6d79044e5730e83a86b0e87ba76b3426113f72a645294cdafd90a217c80c629b",
+    "config": {
+      "minTradeSize": 15,
+      "maxTradeSize": 30,
+      "stopLossPercent": 3,
+      "takeProfitPercent": 5,
+      "enableAI": true,
+      "strategies": [
+        "scalper",
+        "smart-exit"
+      ]
+    },
+    "createdAt": "2025-12-19T02:30:23.495Z",
+    "updatedAt": "2025-12-19T23:12:07.186Z"
+  }
+}

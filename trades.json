@@ -1,0 +1,2078 @@
+{
+  "positions": [
+    {
+      "id": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18",
+      "symbol": "BTC",
+      "network": "bsc",
+      "entryPrice": 87545,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T08:57:46.584Z",
+      "txHash": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18"
+    },
+    {
+      "id": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9",
+      "symbol": "ETH",
+      "network": "bsc",
+      "entryPrice": 2929.46,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "closed",
+      "openedAt": "2025-12-25T08:57:59.813Z",
+      "txHash": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9",
+      "closedAt": "2025-12-27T02:22:19.339Z",
+      "exitPrice": 2926.29,
+      "profitPercent": -14.389000277907693,
+      "profitUSD": -1.5108450291803077
+    },
+    {
+      "id": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087",
+      "symbol": "UNI",
+      "network": "bsc",
+      "entryPrice": 5.806,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T09:52:12.097Z",
+      "txHash": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087"
+    },
+    {
+      "id": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993",
+      "symbol": "LINK",
+      "network": "bsc",
+      "entryPrice": 12.23,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "closed",
+      "openedAt": "2025-12-25T09:57:15.972Z",
+      "txHash": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993",
+      "closedAt": "2025-12-27T02:22:35.739Z",
+      "exitPrice": 12.22,
+      "profitPercent": -14.367486812294656,
+      "profitUSD": -1.5085861152909388
+    },
+    {
+      "id": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f",
+      "symbol": "AVAX",
+      "network": "bsc",
+      "entryPrice": 12.27,
+      "amountUSD": 10,
+      "totalCost": 10.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:02:22.496Z",
+      "txHash": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f"
+    },
+    {
+      "id": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0",
+      "symbol": "BNB",
+      "network": "bsc",
+      "entryPrice": 837.8,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:16.396Z",
+      "txHash": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0"
+    },
+    {
+      "id": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7",
+      "symbol": "CAKE",
+      "network": "bsc",
+      "entryPrice": 1.819,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "closed",
+      "openedAt": "2025-12-25T10:39:24.420Z",
+      "txHash": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7",
+      "closedAt": "2025-12-27T02:23:41.561Z",
+      "exitPrice": 1.799,
+      "profitPercent": -28.187175352589122,
+      "profitUSD": -1.5502946443924017
+    },
+    {
+      "id": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9",
+      "symbol": "ADA",
+      "network": "bsc",
+      "entryPrice": 0.3513,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "closed",
+      "openedAt": "2025-12-25T10:39:30.962Z",
+      "txHash": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9",
+      "closedAt": "2025-12-27T02:24:13.634Z",
+      "exitPrice": 0.3513,
+      "profitPercent": -27.26497052435619,
+      "profitUSD": -1.4995733788395906
+    },
+    {
+      "id": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321",
+      "symbol": "DOT",
+      "network": "bsc",
+      "entryPrice": 1.706,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:44.465Z",
+      "txHash": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321"
+    },
+    {
+      "id": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529",
+      "symbol": "ATOM",
+      "network": "bsc",
+      "entryPrice": 1.984,
+      "amountUSD": 5,
+      "totalCost": 5.5,
+      "status": "open",
+      "openedAt": "2025-12-25T10:39:53.183Z",
+      "txHash": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529"
+    }
+  ],
+  "trades": [
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 10,
+      "hash": "0x07b77f2305b38b3e96ea4d7d501eb6b2fba606f92c358b3da87799d42330eb18",
+      "timestamp": "2025-12-25T08:57:46.349Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ETH",
+      "amountUSD": 10,
+      "hash": "0x8906cfc64fb9dfb70672ebd59fa3faa31407a16511a07ce0cc13b6557dcfa6d9",
+      "timestamp": "2025-12-25T08:57:56.578Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "UNI",
+      "amountUSD": 10,
+      "hash": "0xb2141954b8642f5367a54f0bd8760866bc2c14694e21b6069c04d5fb301e9087",
+      "timestamp": "2025-12-25T09:52:11.893Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "LINK",
+      "amountUSD": 10,
+      "hash": "0x66561c8eb717be3bd1b89702e3ddbba7eed8bdce969f4ae8ab6f08af44124993",
+      "timestamp": "2025-12-25T09:57:15.756Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "AVAX",
+      "amountUSD": 10,
+      "hash": "0xe7b1a0be1634317bf4058a033957232f8b207fa4504bf8dfbbb79fe5711d2f9f",
+      "timestamp": "2025-12-25T10:02:19.263Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BNB",
+      "amountUSD": 5,
+      "hash": "0xe807aa07fb6f2fedd41b206c680c88a2c9f4f0a341b6277f5ef1ca566acf91e0",
+      "timestamp": "2025-12-25T10:39:15.986Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "CAKE",
+      "amountUSD": 5,
+      "hash": "0x46ba58a02be2257f40b11b92f8d20c8bec480aca1719cbcecdf626c7870200e7",
+      "timestamp": "2025-12-25T10:39:23.187Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ADA",
+      "amountUSD": 5,
+      "hash": "0xaaa41bbeaa56c8f8dbcea274b2007b91f2d033765ac0157a15a4f4b4739c31d9",
+      "timestamp": "2025-12-25T10:39:30.728Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "DOT",
+      "amountUSD": 5,
+      "hash": "0xa1bb7ee567509bd5596457aa9c64565785d313aaaa7829952e8e0c3eb9dc4321",
+      "timestamp": "2025-12-25T10:39:37.236Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "ATOM",
+      "amountUSD": 5,
+      "hash": "0xa954a60a7677abfbe8807bc3378f3bd0874daf7b8fb2ee19dda1c35178425529",
+      "timestamp": "2025-12-25T10:39:52.045Z"
+    },
+    {
+      "type": "SELL",
+      "network": "bsc",
+      "symbol": "ETH",
+      "amountTokens": 0.0032427254205221264,
+      "hash": "0x1bdba7ced8a909e5ab3540707f7d9c611477e54ed9679f717baacc86a3dd2d64",
+      "timestamp": "2025-12-27T02:22:19.116Z"
+    },
+    {
+      "type": "SELL",
+      "network": "bsc",
+      "symbol": "LINK",
+      "amountTokens": 0.7767114471938674,
+      "hash": "0x58113ed3199c04bcd64c5189d50d9cc9c2345e4808b074d714e8d74271b25747",
+      "timestamp": "2025-12-27T02:22:35.263Z"
+    },
+    {
+      "type": "SELL",
+      "network": "bsc",
+      "symbol": "CAKE",
+      "amountTokens": 2.4734326601487484,
+      "hash": "0x6fba128046fe120a3ae5456ccd1d15e5eb7c1982ce499758ff08760bdd6fab9e",
+      "timestamp": "2025-12-27T02:23:23.771Z"
+    },
+    {
+      "type": "SELL",
+      "network": "bsc",
+      "symbol": "ADA",
+      "amountTokens": 12.810778881754652,
+      "hash": "0x86bf2f0a81186426f4a390d0b5b8783aca7dd6a615328e9fd374fe689100d682",
+      "timestamp": "2025-12-27T02:24:01.285Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x25ee2072b18e0a84d6b5b1524406f2a782ea176274431e2f38fc25760214f9e3",
+      "timestamp": "2025-12-27T02:34:53.759Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x31f1f3b8685e89335cf680b97de77a4f6d85a6d4010febab6c8abb00df2535ca",
+      "timestamp": "2025-12-27T02:35:02.922Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4aa9181b1c079c5e8237bbdf4a3692cf66d5334fe74d36a0fa27fef82b33dbb2",
+      "timestamp": "2025-12-27T02:35:10.061Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd340b559cecb845b9e91b9cf6d0d60b50b2ba612371dd3d4c1ed19a12f23cdb0",
+      "timestamp": "2025-12-27T02:35:16.220Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x063c929a77ef783c7ebbf7a9c88396db3dda31b36ab7755d63e3e6ff8fb78690",
+      "timestamp": "2025-12-27T02:35:23.520Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1b835c6ca630462629c4df70ea375c1c1676c5561e797964f33b168c7b278417",
+      "timestamp": "2025-12-27T02:35:29.680Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4d3a64e77c39d855e3412be7e550766fb144dfa940c838c6057fb8f98eedf10e",
+      "timestamp": "2025-12-27T02:36:06.903Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x00557438a47933b0e6de568578cabc67cd2b7d62d1c1e9bf434ce0a32389213d",
+      "timestamp": "2025-12-27T02:36:24.176Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa5ac0b39c96116fb6305f365fb3c4c85cc6e6ac2df260687af1ba8125158c2f8",
+      "timestamp": "2025-12-27T02:36:30.200Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x01b7690cf6efa15c6d8831f973954ee47dead51f22832053b9af1d33c96f307b",
+      "timestamp": "2025-12-27T02:36:36.488Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb122ff2d96cb25d57f7e7f2e87d6009cad2a11ba81673cc4829d0171d07f0d86",
+      "timestamp": "2025-12-27T02:36:42.363Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2746263290e8aef86508c913edaa1451d946ab2c53b9eb81d2e8138992761123",
+      "timestamp": "2025-12-27T02:36:42.368Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8d70cbdb2d5b2b8b07350593dc43801c498fb4da2d4d3af9401d9386b31116ae",
+      "timestamp": "2025-12-27T02:36:48.477Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe7063b9290a8e17f7a24f99375652d4eb1927fa5eaaf3fb5c5e07bb0915efd8d",
+      "timestamp": "2025-12-27T02:36:55.434Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xcb3f7e8f8c28ff6eb4463e896cf90cb640e638167c8361fab268639565cd9a61",
+      "timestamp": "2025-12-27T02:37:02.523Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc1a4d232d583499d65f7c3b73565a778119d9c592c54d641d5a378f8032fdae0",
+      "timestamp": "2025-12-27T02:37:02.526Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc12afa2daa010ed00bd6843adf78917bac6ac0d6b01b8418d05c2b6e54c5ac02",
+      "timestamp": "2025-12-27T02:37:08.494Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2103cf920da504513e04b880382d1912d2db773237f8aa339655c430254fb4b0",
+      "timestamp": "2025-12-27T02:37:08.499Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8407d409517470ac00032d872c3ed72fc5e5534dd958bc32fcb2a079e83ee24e",
+      "timestamp": "2025-12-27T02:37:21.813Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe3947c3179e6cff09666f31a8dfa78df7e6312f1d9e4ad1fbf213af5522aadb8",
+      "timestamp": "2025-12-27T02:37:27.763Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd32ab3238cc614001d595e5759f53bc44bff480d6b54dd35712601c1294b1f27",
+      "timestamp": "2025-12-27T02:37:36.014Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xcb4e548bc1607f5c58d0c2002405930d031993559d4996b281f085932fe89bef",
+      "timestamp": "2025-12-27T02:37:36.019Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6a45c7229274977049d906c953300d1e40116fc979ca43ab7ab51176551dfa34",
+      "timestamp": "2025-12-27T02:37:43.134Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2dd2cf278ed816c0d1825c5eff00df9cd51751108cc02e4fa53b60abe24fafb7",
+      "timestamp": "2025-12-27T02:37:49.719Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x05cfb56758d01e22897420550386be3fda89553b1a6d5c5a01f6723fcb71e0b7",
+      "timestamp": "2025-12-27T02:37:56.837Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4ac2612f300e342f84af0d7784c6bb5f85816051a06d6169d1abdc378a8333c8",
+      "timestamp": "2025-12-27T02:38:02.960Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x908f8afc2f6f7791caf7452e7d8cf69be20db63e04e4f32879c62bda6682f827",
+      "timestamp": "2025-12-27T02:38:02.963Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd87f5abf2feb3333eeb2fe0bb60908cb0897ab5398722db18cbf7305e8d32758",
+      "timestamp": "2025-12-27T02:38:08.984Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe2f9544fd704d9f9bee3334184dce4f3d10244e4d96e9cd9152cdb02e7c312f7",
+      "timestamp": "2025-12-27T02:38:08.988Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xde83ee004bbb1ef89237ef7a1a254b075e79f0a0ebf13f6d690d940e796ab81c",
+      "timestamp": "2025-12-27T02:38:16.228Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3ab6ebcbc92e84100d780961d2715f631ae5b0f53d8d7ae227929b2e4a6bfab8",
+      "timestamp": "2025-12-27T02:38:25.601Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x121706dd680df410dd29e8aaca5018fe0178b4ce1d4c98183c226ce1fe3ef94b",
+      "timestamp": "2025-12-27T02:38:34.775Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x07a192527735b9816e838946e0afe253db6d6c4d8abce7cae3c61d024e015f07",
+      "timestamp": "2025-12-27T02:38:40.675Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6a594342ed21be16e096fab6bcb8982a74dcf88ff3809680f91c4fab9cc7b140",
+      "timestamp": "2025-12-27T02:38:46.698Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe053db7e6bdc56dae488f7be423d7085809b52222a8c7e08f97bf962f3d7aa5e",
+      "timestamp": "2025-12-27T02:38:52.756Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2491449690be67507f39111b53cc1ec2d803590c77003fe4cc2bfbe3f723384f",
+      "timestamp": "2025-12-27T02:39:02.371Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x876387457443840a09bf8c9ae4b198654dc7934d83d9ee15a5668b49d8d355ac",
+      "timestamp": "2025-12-27T02:39:05.916Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1fad167de03578b7ff976ada4a4e8312a417e3c0d87b27c95fe45e6dc74087b8",
+      "timestamp": "2025-12-27T02:39:11.784Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x93b0a6219f1e70e5e4a8bd7ab32b5febbf11f2aac8803e2577c7448012b0d7c6",
+      "timestamp": "2025-12-27T02:39:19.005Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x39e798e4b19a108f753332657e1aaadd54af0ed6c2826977837b95169ebe48c7",
+      "timestamp": "2025-12-27T02:39:25.120Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x73e279b11cf8bad52161d1cb02b6880bcecf56c2fd804410e88c47833b513031",
+      "timestamp": "2025-12-27T02:39:31.452Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x16570cac3fd051f61514c45c4422192fcc4183c751530926886ca82b28d9dead",
+      "timestamp": "2025-12-27T02:39:35.956Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9c93ecde3bf6c62d88f366e2ad349e3da12cb4d0bb9716d3094b349f406ccb02",
+      "timestamp": "2025-12-27T02:39:35.959Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7a9a105a415dd3633241b2d85740dcdec7b03aafda5024286c91d8f9237f2ab2",
+      "timestamp": "2025-12-27T02:39:41.938Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe8f9158436cb9b9219d04868f86cf7c8f04feaf056e6f59d100d7fb6092d8eb0",
+      "timestamp": "2025-12-27T02:39:51.016Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x70bdd66685d4e2678537fdf2b92e52d4fdb035fcf9937843cd3445d8240b7e8e",
+      "timestamp": "2025-12-27T02:40:00.116Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6e77fbe6ba2b68ca349f82783e8aab1036e7923ecbe7a8a361dd0c467e91a709",
+      "timestamp": "2025-12-27T02:40:06.075Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8e1d55b38f6bb3c486d8a0a7a73bf17e70fdb0fe0d5c4c038be64bf9b8129fbb",
+      "timestamp": "2025-12-27T02:40:13.194Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x707367cdaf3c55af26b381ad508b77add0be429a5bf1d9e7900282face8d48f2",
+      "timestamp": "2025-12-27T02:40:19.457Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2a19a0e249ba376c70e4b030ea69a6dd9d17e80ef54538fedcbce009a6b2fe09",
+      "timestamp": "2025-12-27T02:40:25.824Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x0b25534a0c78c28ab42259f68ca1fa80e94ec941806c175707183f6c68af5c7e",
+      "timestamp": "2025-12-27T02:40:36.131Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe897c35edfa2253b5fc5044348e3f79f210911e235002bb542c6fc54c2c5741e",
+      "timestamp": "2025-12-27T02:40:36.135Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x24b69182df817a9cd81a184be16d6052ce8c89feccf70cb6ead5e2611d692a4d",
+      "timestamp": "2025-12-27T02:40:42.153Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7186308542a7ecdea8315469c16f19df26f54309ca6366a5ac1cef2a6529376e",
+      "timestamp": "2025-12-27T02:40:48.259Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5cdd744ef8b8f3d02101938b19d0dae68c8d34e004500c7ea551a789648e786e",
+      "timestamp": "2025-12-27T02:40:54.420Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9cdbe388b33eddfca16ae6612279225ccea69e10686b4a0ee74d4393184d2486",
+      "timestamp": "2025-12-27T02:41:07.069Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf3f2cdc4004973ea22fa963a58ce5ff90303fbd113d78d68e447017788903358",
+      "timestamp": "2025-12-27T02:41:07.192Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5297f0004e67daf7a58b6344fd658e73e96a75f5bad2a99f10af823974bd8477",
+      "timestamp": "2025-12-27T02:41:13.013Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5ff07b14644e3999845b0390afc85d148cbf3ca35aec1e096550cc6fc5592731",
+      "timestamp": "2025-12-27T02:41:13.017Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xbeefff5a9a4145f45d15217750ef9b12f44e3f5d820af636d442b2ac9f0c842a",
+      "timestamp": "2025-12-27T02:41:18.994Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x21dc1c0508ff0d7c2560aeee6e66caf649a49e097c137389c0106da5c1265d21",
+      "timestamp": "2025-12-27T02:41:25.119Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8c352f71eac11f570485a2787e5182a5c58943bd8412ad7ed920ffb75a8874ae",
+      "timestamp": "2025-12-27T02:41:31.504Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb67bf242e5bec0311d965c46491bb25ad4ec73c9640489a75a57d29c48418b47",
+      "timestamp": "2025-12-27T02:41:35.951Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x55e067970a442054b2390ed52556b9142bec55fd339d26de458d60fb31fde46f",
+      "timestamp": "2025-12-27T02:41:41.972Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x29dea64ddc38b5b2c4f1af0ab444eb22153608f5139e69c496409f04f203af53",
+      "timestamp": "2025-12-27T02:41:48.069Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa84300eb5bbb3b1be9d50ffe9344c087afe67e0dfbc3a27d42521a2075b8c727",
+      "timestamp": "2025-12-27T02:41:57.149Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe44964e8bc9698df26e883c9568b7135d07c8bff2ce24b886ca4ba3b8db722d5",
+      "timestamp": "2025-12-27T02:42:03.204Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5f98515d0ad05d922826ec66714a37b697312d5a8d8382f5a57077c204bcb1e1",
+      "timestamp": "2025-12-27T02:42:03.207Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x94b155637acccf519333f32894ec44736e6cd168f8c5ac9f0d3e1361b83c82f9",
+      "timestamp": "2025-12-27T02:42:09.206Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdceb0a9d7cad046d3bd256706310b577c913ea7080ac99a96a90c8695948a04e",
+      "timestamp": "2025-12-27T02:42:15.101Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2b40cdaf7ea7eaf44d6f74dd52d6b6c012bcc20eaf7206a00133d54161231eb9",
+      "timestamp": "2025-12-27T02:42:20.974Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x78b2659e085a292bd67a9a9c4e8b30f4bf4165d3cab2dc0d10f7615963bdfee8",
+      "timestamp": "2025-12-27T02:42:28.295Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x62b09a03c3a2046577022f38bba807b000440f8567d0298157164711371237b4",
+      "timestamp": "2025-12-27T02:42:34.395Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa56e65743fe2c05859f8395b238d8458f2bcbbbb0f00021b89807ce4353074ca",
+      "timestamp": "2025-12-27T02:42:40.176Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf940e9a725aef853e270fd8993ed6a7029f07a4327b2b3faa2099f76cb06a111",
+      "timestamp": "2025-12-27T02:42:53.642Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3613916528448667baf89f89c53f5be2283aa97060d228803a2490169c8e5c2c",
+      "timestamp": "2025-12-27T02:43:06.876Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7b3cba4d365d64d85e10c944dc15dbe276caaca2c8be4958b358f8814756881e",
+      "timestamp": "2025-12-27T02:43:06.880Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1a1fad611945d5cd88620d93694a245c1dbaf4089dfbdf95a01d0beb2b74beed",
+      "timestamp": "2025-12-27T02:43:13.103Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe9b94a62e09dca52701ca40ee25f257f2942407ee2bc3df9ce6a466d5601f327",
+      "timestamp": "2025-12-27T02:43:13.107Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd5f2e98ac2216d46fb8303bda62a755d0f5e5181b0650e91bf6cfafb19307d8b",
+      "timestamp": "2025-12-27T02:43:19.074Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe724b342ef65618d17ffba74c82cd793fd1fb931321b373f790e6132d762f47d",
+      "timestamp": "2025-12-27T02:43:26.204Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x482dbfb5d839e683c39d8d77c417b67d90221bcf43fc522a397da5027f7f3782",
+      "timestamp": "2025-12-27T02:43:35.365Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x96a435482066127faaa18ba5b993861642e1b5b6aa6947c1a7a2f665577713ff",
+      "timestamp": "2025-12-27T02:43:35.368Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5a66e5d259423cf6a0b73bdace68cad811a2b64d8299056fb707554a4f81755a",
+      "timestamp": "2025-12-27T02:43:41.433Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc628248cf019ef912deb6ff617d0a509dcc8d0a4c371f047fa5056c27ef9fe21",
+      "timestamp": "2025-12-27T02:43:47.443Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x81117f598cf985e61f30c42d3b310a0c6ddce5d683a9e351393cef8a2f051c26",
+      "timestamp": "2025-12-27T02:43:53.392Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf9cf916e5b95eb8d0ea45f3f641ec8057388a2f58cd52eb7f5f0d526352a6c90",
+      "timestamp": "2025-12-27T02:44:00.360Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x83b9b0e3e6d6d49161a7e12c9f96bdc734f5b490d1c38be1c39b35896792075c",
+      "timestamp": "2025-12-27T02:44:06.444Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb7c5008e8d817a5006e8502f9004edc353efaabea72e92fe678d9aac11787941",
+      "timestamp": "2025-12-27T02:44:13.213Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4126ac08364f66d5915b23d9b6fb39e5e545deaab5b979a31619185105d0a6b7",
+      "timestamp": "2025-12-27T02:44:19.324Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7ab477d950eddfdb762c3200a7b4f3b1bf76fb6df734b3d8718c1c94bb8fd592",
+      "timestamp": "2025-12-27T02:44:25.402Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd5c6195ffbe1679ade24fdc3808e88c5e99c970195342d4ece4cb842ab8ebf70",
+      "timestamp": "2025-12-27T02:44:31.410Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x350bd5f0214259195915f0bbc29b71ffa85d3db7d4190142b9e5b759f766a9dd",
+      "timestamp": "2025-12-27T02:44:36.115Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9a958bc924bead6d993e2595564b7549a6a62ea0f0203e4312275f43f7b396f6",
+      "timestamp": "2025-12-27T02:44:36.119Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x05d2e26b4e432d8f3e66a9670b2646a76ba42fc95b9b5429057e7ac727f418d6",
+      "timestamp": "2025-12-27T02:44:42.099Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7b72b89b3d1a77dfbd3394c1a5699146a54899af8527630248455eb3878f7ab8",
+      "timestamp": "2025-12-27T02:44:42.103Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x087ea5389a59556854ca108df238e1fe554b08c86b4a220744116b47d1851d5c",
+      "timestamp": "2025-12-27T02:44:48.193Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x588d99da4c4b35637f2a1094f47f7a94863a5ef8bc3fa7ec5d341ae99564df80",
+      "timestamp": "2025-12-27T02:44:55.291Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x270784fcf599e480729f45dedaab33832990446b04e8c8bca81ed2f95754ff14",
+      "timestamp": "2025-12-27T02:45:02.270Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5da6e9879b04479fab5bab694a7456782ce255f7ab697bf2664cc7050a86a016",
+      "timestamp": "2025-12-27T02:45:06.397Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xfaff03ea3189188d1de24bc0892b7c9142374186019d9b189dde761f1d7bb162",
+      "timestamp": "2025-12-27T02:45:12.455Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x72f30a3683b1b5a15392ed855975635fdb803d4debe9f0fa4e952a0cb4c075e3",
+      "timestamp": "2025-12-27T02:45:26.004Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xae950cab21d75b42fbed17ae0da592dbad31bbd9ebffcfca7df1b042de433772",
+      "timestamp": "2025-12-27T02:45:32.412Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xff89d9d947c4c99d7232b1412e9b3ff323b02ceec154e6590de3a593e96d622f",
+      "timestamp": "2025-12-27T02:45:36.121Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5bc97f35e04c0c36cf1a0b510499da4b3ce56f4db0cc3ae7d38735e705d8ff53",
+      "timestamp": "2025-12-27T02:45:42.015Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4fa41c47de0d554aeee0507738f778d50bfea291210d7497c853ad6150f45141",
+      "timestamp": "2025-12-27T02:45:42.019Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6c7f2a0e1358963a1e90a7459ff9bc2911f8e6f8c6e7058b8d1a0e31cc218774",
+      "timestamp": "2025-12-27T02:45:48.129Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1d5606a524b1d980809ed801a99f3767fdb937d1f42d2bc4006360fad5fe3b76",
+      "timestamp": "2025-12-27T02:45:54.321Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd16c7850fc5ed89de438420b0382774e090f39af9389a7f24299a91f27cdf5a2",
+      "timestamp": "2025-12-27T02:46:01.545Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x0571636e585326f721bb01eb5932643de174e6a330aa30b32bb2168f99110e82",
+      "timestamp": "2025-12-27T02:46:06.094Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc85810cb03068f438a4010896d22b33893d7e2a8aa68d1bb3aae70afab60aebd",
+      "timestamp": "2025-12-27T02:46:12.132Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x659d12518989d38541d262931425bb798c0f43485c691719621b5c3867ddcaa2",
+      "timestamp": "2025-12-27T02:46:21.231Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x45096bd9c0f6ab5d76a88dfb73c29be10ae7e5da782f89729d789e16d7f75e9a",
+      "timestamp": "2025-12-27T02:46:36.729Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdd8a06c5810ae31519609aa5d7ad27e8759195d63c59cdf084b177a4df6b0550",
+      "timestamp": "2025-12-27T02:46:36.734Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd8b9bf56c8ad6a4359c462ca35590e313ba8e833b09be3c5036b9864ccfa7b49",
+      "timestamp": "2025-12-27T02:46:42.901Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7e2a8088e6b22a89c057e01b2327875b7804b73cc81bb6b4b6c17f2b36d5b79e",
+      "timestamp": "2025-12-27T02:46:49.036Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd0bd8d1823b4a51f69493eb850645c02db21f1423599468c0fe395692d3c7261",
+      "timestamp": "2025-12-27T02:46:49.040Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3657a85d4d8c5eb2ea06fc554d56ac0356b0fde76e76b18588ccd39a331fcc71",
+      "timestamp": "2025-12-27T02:46:55.144Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc2c238bdb0d6c9c1d2155b2602e5537f86d544351f495793fa617bfc3400f339",
+      "timestamp": "2025-12-27T02:47:01.045Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd3349dc7bc5dac9643b69ae2eb0cddd2e115de89be97f19363323d0ee2c34d3e",
+      "timestamp": "2025-12-27T02:47:06.138Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3002ff79cd18ff86eeb57362d9e7590da758c7b11a7ad1d4854f2f4965dbd444",
+      "timestamp": "2025-12-27T02:47:06.142Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6f120722ab239d942c268020776fd109e914066bbf27b64099adcd1868105222",
+      "timestamp": "2025-12-27T02:47:12.899Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x70eb59b160a2be7245ed15e66132310c99e031ecd8608015d934d4dbc56efa84",
+      "timestamp": "2025-12-27T02:47:22.044Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9e5b2a0426e5f5e7639b1a0908f2364fd26d7bca53ebc5b3471fb69fef8ed94e",
+      "timestamp": "2025-12-27T02:47:31.172Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7bbeff9d951a61c730e057665ee1ae15659fef3dfc8b28b396557ec921f4476c",
+      "timestamp": "2025-12-27T02:47:36.124Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2427a53b03333cf87c75cb71fae9976c74ed5f32fe65fcb9c30720ad02cd6fee",
+      "timestamp": "2025-12-27T02:47:36.128Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x23878fbe45df731d6546f6cc2f43cd8df35af95fecbff4e9108ef7da408029ed",
+      "timestamp": "2025-12-27T02:47:42.122Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb957c85e936b483acfa4f39efc26046a07c5102afb2c23a5828bf07ec720914c",
+      "timestamp": "2025-12-27T02:47:42.127Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9414314682838f5d1b85885745020a3f9bf0fb8d4eed515fad3df4f00dd341c4",
+      "timestamp": "2025-12-27T02:47:48.221Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf5e679e47aabe309f6ab65bff6750321e73c4c2b5e5b99472cc75393c5315b07",
+      "timestamp": "2025-12-27T02:47:54.312Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5e79b75a1d79606b4691a6b6b7114c54390a8ddfdf7ef09ec7d194c3da8fc755",
+      "timestamp": "2025-12-27T02:48:12.964Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x786a635d29cbc7839f98ecf3801594bed3ef7ebec3aa792870170f011bc764e2",
+      "timestamp": "2025-12-27T02:48:17.083Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc1ce3e74b77f68444921b0649462db0b98213a88429703219e8e256ff369c871",
+      "timestamp": "2025-12-27T02:48:22.994Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x48a046e8ea158e8e414368d73c1fb54a420c54d3a7fe02cd5db8d9ee2fb42649",
+      "timestamp": "2025-12-27T02:48:29.106Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9cb9d71ddb26342f1f75f03c4ce5aa2087fabe9d53bd940061fcd628ee252d24",
+      "timestamp": "2025-12-27T02:48:36.215Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x66dcda1f790537e6d3cc3b57afc339ffd41daaf0a94853a5fc35d33b10f65491",
+      "timestamp": "2025-12-27T02:48:42.130Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xce58bea26a8d94ff1ec1d7a6255142b859f67fa5c5254b57e84a2eb8c92a64c5",
+      "timestamp": "2025-12-27T02:48:42.134Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x0ce24feedb83d24f3ef71e84b8c69f42c2a45b2774f1f77861006082928e0fd6",
+      "timestamp": "2025-12-27T02:48:48.226Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9d2e972e31f4fdc16a47c284ad4d7efd43e86f2e69274992e86687912a9fa8d0",
+      "timestamp": "2025-12-27T02:48:48.229Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xcdf87fbfac2d3ff4129e2be67edc7f4287e1655aadbfda19873744e2e56b8dd2",
+      "timestamp": "2025-12-27T02:48:54.271Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb26d8905e751ab71ca54b624370e53bd72f6d9117ff1602613d9c568ca4ff9e3",
+      "timestamp": "2025-12-27T02:49:03.122Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3ebe49aac68a5827db5259e1a033b3abcdbafd9e8436a557d528235e37ae5db5",
+      "timestamp": "2025-12-27T02:49:03.151Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x86aff2d691d3a8273131090fed24dac37dc78a2626d2d1d42834a32b98a15957",
+      "timestamp": "2025-12-27T02:49:09.068Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa2c1408ea65d7c3049acf3a1e5ab1eca0d6167f8fe60c5ee01bb0f2a07881007",
+      "timestamp": "2025-12-27T02:49:09.072Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7d6fa22e7979ab9df7bd43d385dbf59999ec2c124aa3f987ca06c9b8807e4829",
+      "timestamp": "2025-12-27T02:49:16.175Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x98eff99362d859c5177f8d945ebd099c838894ee30e286a5f0d6033c72a09ea8",
+      "timestamp": "2025-12-27T02:49:22.681Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x48aa7f1920a9092373d5e6a3da424f11613069ac489f6c8669d9d7a902cf3f67",
+      "timestamp": "2025-12-27T02:49:28.805Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xfa181f9b7aaec2273384177d5a6391e8381ee78496a9b64a7e9cf9dd5aeac836",
+      "timestamp": "2025-12-27T02:49:36.131Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x56e0b83cbf5a48aecfd249be29c41f6a0830053812b0a377a94f730c143a14fc",
+      "timestamp": "2025-12-27T02:49:42.205Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc73787bee833a36b8cb03bce0bbe332e6b04c8ada59322d28c834134ff5aad97",
+      "timestamp": "2025-12-27T02:49:51.330Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1bd9419c9d8400ad92ae10d25480ca3830a852d5c760d185a77e78dc21bbc96e",
+      "timestamp": "2025-12-27T02:49:57.440Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x017a6a0bee3945097ce4299d2e0f230bce0e2bcd42478e0a1b4eb722e82eb215",
+      "timestamp": "2025-12-27T02:50:10.150Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa5655a3457bb106532a26de04d09cc649f0d61805a92993ed244b99330311eaa",
+      "timestamp": "2025-12-27T02:50:19.314Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf38cbc56d55dd2548647af6d18fb54272e0a42ebc0ce89d7ccf099bb7b8f6c29",
+      "timestamp": "2025-12-27T02:50:25.523Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x5768055065c38eb7182caa70f9351bff6325be89b7fe0ef133d6463d608c0118",
+      "timestamp": "2025-12-27T02:50:29.660Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb683bed86bbd5f91eb602eafc11845640bd44c6649fc420c3d16e7438ba72b5e",
+      "timestamp": "2025-12-27T02:50:35.748Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xaefa2da6231ba7b1ca5c1ae3b85e7229cc9379a344640b7d63561e2779c86eeb",
+      "timestamp": "2025-12-27T02:50:35.754Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x25d6a5d17046f543acd9a9e58e34506c168b3a2ce038ab5325c1a26fc3414d1a",
+      "timestamp": "2025-12-27T02:50:41.701Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x33847bfc1643c6b6b51a7715f9dbb93853a2900ec3483e9ed3432b0016454d5c",
+      "timestamp": "2025-12-27T02:50:47.560Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x362c095ec8897e5ceafda8ef67697b05e5c29870c44b4da2ab07b9e226d40dc7",
+      "timestamp": "2025-12-27T02:50:47.563Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd3f113872ce3c8edfda16ad8e8fab87702015e68c6848f369c1c2864c3f1358c",
+      "timestamp": "2025-12-27T02:50:53.566Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x19916ab9fd6fe5c44a762a4cdf345c01d736cca5a002d3fea2784fa9f3435584",
+      "timestamp": "2025-12-27T02:50:59.651Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc9a1915c49d2534578dd486b7f1ee57e18d647887ba20618ba0bc4c688b5624a",
+      "timestamp": "2025-12-27T02:51:15.395Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1cad6682d26f43fd269b67135181704f58edb0d478fe28e90164c263d6a349f4",
+      "timestamp": "2025-12-27T02:51:22.499Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x7aef549b1015bdee6c42f63b7490eb282c967e0942a476f1fe5b79553896a517",
+      "timestamp": "2025-12-27T02:51:28.611Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc953863cff8d05c26dd22fe413b3c05ec554b03d68921e8651b9e68585409142",
+      "timestamp": "2025-12-27T02:51:34.713Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3bd01ad384d85f5b1f4ba40846212bd49db1599e746445c177d6afbdb132c3ee",
+      "timestamp": "2025-12-27T02:51:34.717Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x297b6cd7243a8006e1301e06ff481416ab39fdb12ba19fe6231f38ce23168006",
+      "timestamp": "2025-12-27T02:51:40.703Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x87e4662748d479cc20d7115d78dc207dceff4927823f0ce6c16cf25bb3938b7d",
+      "timestamp": "2025-12-27T02:51:40.707Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x396365a5cba8ce887dd334fe4518fb58a27a15d4f14287dfb3721280bce41c07",
+      "timestamp": "2025-12-27T02:51:46.820Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc9faf42a6f2faeac1352df0d16d21d5e1a58376ccab863e45caf5c02e1715243",
+      "timestamp": "2025-12-27T02:51:46.824Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x115cab5bc81fa86ce418d273f13031bc92b43d27fdf6967c4f518abe328d3b80",
+      "timestamp": "2025-12-27T02:51:52.919Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xec3d92a376f45c9893ea5ad05b5036ddc1dc5cd5ae05a02606e6cc23d2884166",
+      "timestamp": "2025-12-27T02:52:07.046Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x967114a88fda1a1fdd6847ecd330c4f4d900e861f39a40454bae2ab9beff3bcf",
+      "timestamp": "2025-12-27T02:52:14.494Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x09490dfa3f5099472f11920bb3758220d6a47d8403f4016d1f1af8315fcc30f5",
+      "timestamp": "2025-12-27T02:52:20.847Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdacec9cc36771594c21e2b403cfbcba19fb78f85efe9b17fb6b37b55eec992f3",
+      "timestamp": "2025-12-27T02:52:32.831Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf965308dc1195cd2907cd3c23f3a6bea07baa0bb48b621f1c12fbac158d07dd8",
+      "timestamp": "2025-12-27T02:52:32.834Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x51ff231c26ab5e5bf4c53535296f2a78af2c67ce3c05736d9ec64eda3b60ed14",
+      "timestamp": "2025-12-27T02:52:39.044Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3aca3684633c24867dbc7fd2a13a48fe8df8c7b0a8399c4bd7332ef80941ca0d",
+      "timestamp": "2025-12-27T02:52:45.913Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4ec9a48574f373f30742bdb0887a4fa3973f95b1c418d8c142f8c705396b966c",
+      "timestamp": "2025-12-27T02:52:51.749Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xbaabbd520cdd22486b21167f265676bdfa52b91320dc1cf1e9c4438e3e9497fd",
+      "timestamp": "2025-12-27T02:52:57.841Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc2253962853415a95a6f8636075f2402741b1624f9731dd78291b660af904644",
+      "timestamp": "2025-12-27T02:53:04.929Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd4a8fe935abf37f3a5d4242153010df7f61fedd1f45ad5940d701841e4f2be52",
+      "timestamp": "2025-12-27T02:53:10.680Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x0a9b056cd9712a962e6bb6a8f16676f0416cd45a80cce2385b0033ff2c85fe0f",
+      "timestamp": "2025-12-27T02:53:32.991Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x544c1fdcb8a0b6e129eb03a6ea0e1abf43a6dacbb11cad654daa03cf642ff598",
+      "timestamp": "2025-12-27T02:53:37.146Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8896dbff3769b036257f619f6997050ffd1dbfa9ee0250863d5ea25d4424cbe0",
+      "timestamp": "2025-12-27T02:53:43.001Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xc6bf3849e2e31429536be2030606ac0b8ac197cd7ac712f9c41516694bd1cd90",
+      "timestamp": "2025-12-27T02:53:43.005Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x3d6a852236e3690a322a603e0b36a507ee9ce6f18095df1b91e0474b5d8b50f6",
+      "timestamp": "2025-12-27T02:53:49.082Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x623d15e1176f413b7b7450a52035fa25ea502a367c25cf8c83af449c4c28dbd3",
+      "timestamp": "2025-12-27T02:53:49.086Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x667df82586e8ed2d45d70c552c0ac7af3747d8ab851a6eee7c0b4dd541223d5a",
+      "timestamp": "2025-12-27T02:53:55.381Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x91e363a0f7c215400aae57fbfab020e0f2dbefd599e936e17cb7291f5bac2afe",
+      "timestamp": "2025-12-27T02:54:06.157Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x727ff8e00764329e66aff84b950c8268c1ce488d11d5cb4464d817c5895ce1bf",
+      "timestamp": "2025-12-27T02:54:15.279Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4e3c4ae7184267ff602f5c1a71ea2a4b0458e399ce796fb85790a095126147f3",
+      "timestamp": "2025-12-27T02:54:28.620Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6364f1121c5628e1dbd7b54b172dac188aa1dad85cd6fece2816bf7013b46dee",
+      "timestamp": "2025-12-27T02:54:37.180Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf7957210a23f1e04d016142ba603216e6c93d0e3f8f1bc713dfb4df1dca950a5",
+      "timestamp": "2025-12-27T02:54:41.726Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xfbedae80f51e6fef07a78adc4a2c8bbe80be5b86eea462d29b234ee41b7a97f5",
+      "timestamp": "2025-12-27T02:54:47.597Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x40b74ea2380f85794a5f188afa846504fbedb48a747bd8f2ec296d3d29f218e4",
+      "timestamp": "2025-12-27T02:54:47.601Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x718c1f8f8f6126607e9bb747c164a88179122649972830b13a8d78ddf6bbc8d6",
+      "timestamp": "2025-12-27T02:54:53.747Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8cdd0acd23ed922e23be05c7c50d458e656570f492b96a53d958df6a208fe8d9",
+      "timestamp": "2025-12-27T02:54:59.660Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2032661c42e7331975fccfa0182062867d011fb6177dad4222993df35114824f",
+      "timestamp": "2025-12-27T02:55:06.246Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdb7c2b64a2c9d576caa3a9a628dbbe47a2cbdb406b036a18ababde600ab9f483",
+      "timestamp": "2025-12-27T02:55:12.348Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x166982161d83f86953fceed4739e896cbf897683ba67659a0cf60b4d12bc67d0",
+      "timestamp": "2025-12-27T02:55:18.437Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa39803f3505419d69c2c58c9253ba14dc6a8a1af17ad7ba5369227acdfed88ae",
+      "timestamp": "2025-12-27T02:55:31.545Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x26f6405ff31959f7a30c260559125297f79a2b9c4f5fd5133617a72e27362bbf",
+      "timestamp": "2025-12-27T02:55:36.529Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9240ae344b1b2afd0e4370455a725cea481f24f49e1af5fca0bc635ee817c696",
+      "timestamp": "2025-12-27T02:55:36.534Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x473e3b1d0b3ca02e88e17b80fbfcb973f1587992dd11aceb877643fbe2302d67",
+      "timestamp": "2025-12-27T02:55:42.691Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xfe2e3da217c7ff919e7821c38b2623a4a29fd7e22df7c492882f33a6cb84bdcc",
+      "timestamp": "2025-12-27T02:55:42.696Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x2a4a1697a7ac8aef17a18c7d6afcb8094e325291925a065f477905d483c83d34",
+      "timestamp": "2025-12-27T02:55:48.844Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xd94f3124c97faf316785e8905690a2196be5327eeabd86462f20e039f76d2b15",
+      "timestamp": "2025-12-27T02:55:55.003Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x9919c935f5d9eb321f3a34fd55045db803181329b0bd1798c28862e07c1799bf",
+      "timestamp": "2025-12-27T02:56:03.118Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1c9c99efd69ed7546f599a15e1e147527980eaae3736a15637b22c67cf58dc54",
+      "timestamp": "2025-12-27T02:56:03.121Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xbb98794bb3b39ed4ef91686a42e7583b08856496a5343fa7dc0575a3bd70f35e",
+      "timestamp": "2025-12-27T02:56:09.353Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x20d37630f470052404e4c00e91780c02df0b52901668b07e19ffa7779b3c472e",
+      "timestamp": "2025-12-27T02:56:09.358Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xb218c9fa87bcf8751aef6a6faa9dda36c554b62942a5c3a3f1c475fa65f2a1cc",
+      "timestamp": "2025-12-27T02:56:15.437Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x4c6653dd5bc40dbedf9e6a015ce9d13481a04f05bc8c9b7aa8dbeacc247e2d6e",
+      "timestamp": "2025-12-27T02:56:24.619Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xe59417fe29313ddd3ff4352ce98a11e2a18242ee8401444bf2dd8b688ec9f8bf",
+      "timestamp": "2025-12-27T02:56:30.928Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x6af4d11e78f35c8f861ed2296405e331c36fd32e551bf67ad5253b162efbf96a",
+      "timestamp": "2025-12-27T02:56:38.168Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x86021c228f2127b02d7acd177ebcc6c75c657ce837dd9d46849079c4f5c4918a",
+      "timestamp": "2025-12-27T02:56:38.172Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdc8acd273f6bacf9d3b821c7b27d9796319284dade7ac7015d41fec36438c580",
+      "timestamp": "2025-12-27T02:56:56.455Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xac4ef032c91be065d23f7356541cd78128ec1ef21e6bb61140f0a2de65bd8930",
+      "timestamp": "2025-12-27T02:57:02.667Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xea17899b45d89533971d994c03e999c384ec757014a32dabafe71ebbdf9fc551",
+      "timestamp": "2025-12-27T02:57:06.798Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x1cc5fe9848fe65222d09a391ac18561dd17cffd58880ee7bf4bbf9eea452760c",
+      "timestamp": "2025-12-27T02:57:06.801Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x42bceaa52da2f5cc79faaa05c297de722377003b77728d09a4e8e2993718925a",
+      "timestamp": "2025-12-27T02:57:12.703Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x8a8a8a65d101dad17c1486803c120b49abc174f042bdee3360ef71afb27208fd",
+      "timestamp": "2025-12-27T02:57:19.029Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xf558e143276eacf41330ae38123153e8016c6e48864530004bc7adf8cbdb5f2b",
+      "timestamp": "2025-12-27T02:57:19.035Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xa64840dad52e46f3171cb23098591c5386a2ac6335e84c2bb6ea356322adabe3",
+      "timestamp": "2025-12-27T02:57:25.182Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x366a4e2c004d1339d5fedd2a8d3d373bf3231fb9f99455334db5a87192e4e1a6",
+      "timestamp": "2025-12-27T02:57:25.184Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0xdc4aaeb96e1fc170e6463bcd36ae6ec5063a01683ab8df512a283fb2308785e6",
+      "timestamp": "2025-12-27T02:57:36.459Z"
+    },
+    {
+      "type": "BUY",
+      "network": "bsc",
+      "symbol": "BTC",
+      "amountUSD": 50,
+      "hash": "0x724fb61a3f2c8f0481f63b5050fb19ad135ec3ca65148189131e637562b5e814",
+      "timestamp": "2025-12-27T02:57:36.464Z"
+    }
+  ],
+  "dailyPnL": -6.069299167703239,
+  "lastUpdate": "2025-12-27T02:57:36.464Z"
+}
